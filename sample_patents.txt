@@ -1,0 +1,7 @@
+# Sample patent numbers — one per line
+# Lines starting with # are ignored
+12000000
+11466319
+11123456
+10781483
+9876543
